@@ -15,6 +15,5 @@ dist/
 .env.development.local
 .env.production.local
 
-# VS Code
-.vscode/
+# IDE
 .idea/
